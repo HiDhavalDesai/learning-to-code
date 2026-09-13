@@ -1,0 +1,9 @@
+- Start of game intro of Google Dino Game!
+- Start button and instructions
+- press start (or space bar), and game starts
+- go to instructions to understand what the goal / point of the game is.
+- make it colorful and not just black and white.
+- different color animals trees and background.
+- add the day and night theme
+- make the dino evolve or even change shape as you get to higher scores
+-  the game goes infinitly or can stop at 999999 (this way we have an end).
