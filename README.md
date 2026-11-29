@@ -52,7 +52,7 @@
                 <td><a href="html-css-javascript\Projects\project_1_lyrics.html">Lyrics</a></td>
             </tr>
             <tr>
-                <td>2</td>
+                <td>Project # 2</td>
                 <td></td>
             </tr>
 </table>
