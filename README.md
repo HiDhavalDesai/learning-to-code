@@ -10,7 +10,7 @@
         </tr>
             <tr>
                 <td>1</td>
-                <td>Introduction to HTML</td>
+                <td><a href="html-css-javascript\lecture_1.html">Introduction to HTML</a></td>
             </tr>
             <tr>
                 <td>2</td>
@@ -49,7 +49,7 @@
             <tr>
                 <td>Project # 1</td>
                 <td>HTML</td>
-                <td>Lyrics</td>
+                <td><a href="html-css-javascript\Projects\project_1_lyrics.html">Lyrics</a></td>
             </tr>
             <tr>
                 <td>2</td>
