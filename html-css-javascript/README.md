@@ -2,7 +2,7 @@
 
 <table>
 <thead>
-<th colspan="2">HTML & CSS</th>
+<th colspan="2">HTtML & CSS</th>
 </thead>
         <tr>
          <td>Lecture</td>
@@ -14,10 +14,6 @@
             </tr>
             <tr>
                 <td>2</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>Project # 1</td>
                 <td></td>
             </tr>
 </table>
@@ -34,6 +30,26 @@
             <tr>
                 <td>1</td>
                 <td></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td></td>
+            </tr>
+</table>
+
+<table>
+<thead>
+<th colspan="3">Projects</th>
+</thead>
+        <tr>
+         <td>Projects</td>
+         <td>Languages</td>
+         <td>Title</td>
+        </tr>
+            <tr>
+                <td>Project # 1</td>
+                <td>HTML</td>
+                <td>Lyrics</td>
             </tr>
             <tr>
                 <td>2</td>
