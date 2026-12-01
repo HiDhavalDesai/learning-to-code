@@ -14,7 +14,7 @@
             </tr>
             <tr>
                 <td>2</td>
-                <td></td>
+                <td><a href="html-css-javascript\lecture_2.html">Hyperlinks</a></td>
             </tr>
 </table>
 
