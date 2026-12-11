@@ -58,6 +58,6 @@
             <tr>
                 <td>Project # 2</td>
                 <td>HTML</td>
-                <td><a href="html-css-javascript\Projects\project_2_lyrics_w_art.html">Lyrics with Art</a></td>
+                <td><a href="html-css-javascript\Projects\project_2_lyrics_w_art">Lyrics with Art</a></td>
             </tr>
 </table>
