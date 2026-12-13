@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio in Webpage</title>
+</head>
+<body>
+
+    <!-- This is the song I got from youtube audio library - https://www.youtube.com/watch?v=d0EKtd7zWdY; since I didn't download the file, it's causing issues where it doesn't 
+     work -->
+
+     <p>Title of first Song</p>
+    <audio controls autoplay loop>
+        <!-- you can add the muted attribute, so it autoplays but muted; loop allows for the audio to loop -->
+        <source src="https://www.youtube.com/watch?v=d0EKtd7zWdY" type="audio/mpeg"> <!-- adding the type makes it easier for the browser to determine how to handle the audio file -->
+         <!-- This first line is called the source; it allows you to use a file extension that is compatible with the browser.   -->
+        <source src="https://www.youtube.com/watch?v=d0EKtd7zWdY" type="audio/wav">   <!-- This second line is called the fall back; it allows you to use a second type of file extension if the fist one doesn't work.   -->
+    </audio>
+
+    <p>Title of Second Song</p>
+    <audio controls autoplay loop>
+        <source src="https://www.youtube.com/watch?v=d0EKtd7zWdY" type="audio/mp3">
+    </audio>
+
+    <!-- It's neater to move files into a separate directory, like audio/music -->
+
+</body>
+</html>

@@ -20,6 +20,10 @@
                 <td>3</td>
                 <td><a href="html-css-javascript\lecture_3.html">Images</a></td>
             </tr>
+            <tr>
+                <td>4</td>
+                <td><a href="html-css-javascript\lecture_4.html">Audio Files</a></td>
+            </tr>
 </table>
 
 
@@ -58,6 +62,6 @@
             <tr>
                 <td>Project # 2</td>
                 <td>HTML</td>
-                <td><a href="html-css-javascript\Projects\project_2_lyrics_w_art">Lyrics with Art</a></td>
+                <td><a href=""></a></td>
             </tr>
 </table>
