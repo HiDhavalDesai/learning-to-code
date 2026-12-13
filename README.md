@@ -24,6 +24,10 @@
                 <td>4</td>
                 <td><a href="html-css-javascript\lecture_4.html">Audio Files</a></td>
             </tr>
+            <tr>
+                <td>5</td>
+                <td><a href="html-css-javascript\lecture_5.html"></a></td>
+            </tr>
 </table>
 
 
