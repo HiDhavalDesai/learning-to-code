@@ -26,7 +26,7 @@
             </tr>
             <tr>
                 <td>5</td>
-                <td><a href="html-css-javascript\lecture_5.html"></a></td>
+                <td><a href="html-css-javascript\lecture_5.html">Video Files</a></td>
             </tr>
 </table>
 

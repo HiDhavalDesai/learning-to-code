@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos</title>
+</head>
+<body>
+
+    <!-- main file types will be .mp4, .webm or .ogg -->
+
+<a target="_blank" href="https://www.youtube.com/embed/-7_-eckjzfI?si=4m7_tgwloD8FEAGB"> <video src="" height="500" width="500" controls autoplay muted loop>
+            <!-- attributes can stay with the first video tag -->
+        <source src="video.mp4" type="video/mp4">
+        <source src="video.webm" type="video/webm">    <!-- you should also tell the browser about the video format -->
+        <source src="video.ogg" type="video/ogg">
+        Your browser does not support the video tag.    
+    </video></a>
+        <!-- The second source is a backup like for the audio file. -->
+         <!-- by surrounding the video tag with an a tag, when the video is clicked it will go to that click; instead of playing the video directly, or showing the controls. -->
+          <!-- to open in a new tab, use the target attribute of _blank -->
+
+<br>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-7_-eckjzfI?si=4m7_tgwloD8FEAGB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    
+</body>
+</html>
