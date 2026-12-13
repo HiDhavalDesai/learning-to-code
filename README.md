@@ -28,6 +28,14 @@
                 <td>5</td>
                 <td><a href="html-css-javascript\lecture_5.html">Video Files</a></td>
             </tr>
+            <tr>
+                <td>6</td>
+                <td><a href="html-css-javascript\lecture_6.html">Favicon</a></td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td><a href="html-css-javascript\lecture_7.html"></a></td>
+            </tr>
 </table>
 
 
