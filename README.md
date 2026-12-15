@@ -34,8 +34,18 @@
             </tr>
             <tr>
                 <td>7</td>
-                <td><a href="html-css-javascript\lecture_7.html"></a></td>
+                <td><a href="html-css-javascript\lecture_7.html">Text Formatting</a></td>
             </tr>
+            <tr>
+                <td>8</td>
+                <td><a href="html-css-javascript\lecture_8.html">Span & Div</a></td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td><a href="html-css-javascript\lecture_9.html">Lists</a></td>
+            </tr>
+
+
 </table>
 
 
