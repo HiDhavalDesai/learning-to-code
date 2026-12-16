@@ -44,6 +44,10 @@
                 <td>9</td>
                 <td><a href="html-css-javascript\lecture_9.html">Lists</a></td>
             </tr>
+            <tr>
+                <td>10</td>
+                <td><a href="html-css-javascript\lecture_10.html">Tables</a></td>
+            </tr>
 
 
 </table>
