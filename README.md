@@ -48,6 +48,10 @@
                 <td>10</td>
                 <td><a href="html-css-javascript\lecture_10.html">Tables</a></td>
             </tr>
+            <tr>
+                <td>11</td>
+                <td><a href="html-css-javascript\lecture_11.html">Buttons</a></td>
+            </tr>
 
 
 </table>
