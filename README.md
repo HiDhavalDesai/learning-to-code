@@ -52,6 +52,10 @@
                 <td>11</td>
                 <td><a href="html-css-javascript\lecture_11.html">Buttons</a></td>
             </tr>
+            <tr>
+                <td>12</td>
+                <td><a href="html-css-javascript\lecture_12.html">Forms</a></td>
+            </tr>
 
 
 </table>
