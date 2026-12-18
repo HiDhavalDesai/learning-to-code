@@ -6,6 +6,41 @@
     <title>Buttons</title>
 </head>
 <body>
+    <!-- we will create a button and add a little css, we separate each css propert with a ; -->
     
+    <a href="lecture_10.html">
+         <button style="font-size:25px; background-color: black; color:red; border-radius:15px;">Store Hours</button>
+    </a>
+
+<!-- we linked the button to another page -->
+
+    <br>
+    <br>
+
+    <a href="https://www.google.com">
+         <button style="font-size:25px; background-color: white; color:red; border-radius:15px;">Google</button>
+    </a>
+    <!-- we linked the button to another website -->
+
+
+<br>
+<br>
+<p id="greeting">Change this text</p>
+<br>
+<br>
+         <button onclick="doSomething()" style="font-size:25px; background-color: red; color:white; border-radius:15px;">Change text above</button>
+
+
+<!-- we can add javascript to the button as well. the id attribute needs to be added to what we want to change-->
+
+
+<script>
+    function doSomething(){
+        document.getElementById("greeting").innerHTML = "Good Morning"
+    }
+</script>
+<!-- The javascript is saying - this function/operation is to find this id, then change that id text it is linked to in the html document to say good morning. the inital text is not relvent. -->
+
+
 </body>
 </html>
