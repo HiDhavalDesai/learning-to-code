@@ -1,4 +1,9 @@
 # Learning to Code
+Welcome! This repo is my place to learn, practice, and keep track of everything I'm learning about programming. It's built to work two ways:
+
+- **A reference:** Come back anytime to look up a topic, re-read a lecture, or see how a project was built.
+- **A way to learn:** Follow the lectures in order, starting from the basics, and build up to real projects.
+
 ## HTML, CSS & JavaScript
 <table width="100%">
     <tr>
