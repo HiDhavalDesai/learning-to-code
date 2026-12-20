@@ -102,7 +102,8 @@ This repo is my place to learn, practice, and keep track of everything I'm learn
                     <tr>
                         <td>14</td>
                         <td>
-                            <a href="html-css-javascript/lecture_14.html">Introduction to CSS</a>
+                            <a href="html-css-javascript/lecture_14.html">Introduction to CSS - HTML File</a>
+                            <a href="html-css-javascript/lecture_14.css">Introduction to CSS - CSS File</a>
                         </td>
                     </tr>
                 </tbody>
