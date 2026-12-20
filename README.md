@@ -56,6 +56,10 @@
                 <td>12</td>
                 <td><a href="html-css-javascript\lecture_12.html">Forms</a></td>
             </tr>
+            <tr>
+                <td>13</td>
+                <td><a href="html-css-javascript\lecture_13.html">Header & Footer</a></td>
+            </tr>
 
 
 </table>

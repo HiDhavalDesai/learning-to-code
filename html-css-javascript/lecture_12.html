@@ -6,6 +6,98 @@
     <title>Forms</title>
 </head>
 <body>
+
+<!-- action is for where we want to send the form to, generally done with back end languages like php; it will send data to the action, method is either a get or post, post is username and password, whereas get is for incencitive data; if there is a large amount of information that we are sending you need to add enctype="multipart/form-data"; this allows the form to be send by breaking the data into smaller parts and then reassembling it when all parts are received. -->
+
+    <form action="index.php" method="POST" enctype="multipart/form-data">
+
+            <!-- for any kind of input you need an input tag and then type, you can have password, phone number, text, textbox, textarea -->
+             <!-- the for attribute is for screen reader, but also you can click on the label and it will allow you to type in that textbox  -->
+            <label for="username">Username:</label>
+            <!-- input by default is a textbox, but we should still use type to specify what we need; like passwords,emails and telephone numbers -->
+            <input type="text" id="username" placeholder="Username" minlength="5" maxlength="10">
+            <!-- a matching id tag is needed for the input tag which should match the label for tag, we can add other attributes required, min and max; max stops the typing on the page at that number; you can add a placeholder attribute as well, to the input tag; this way the placeholder name displays inside the textbox -->
+            <br>
+
+            <label for="password">Password</label>
+            <input type="password" id="password"  minlength="5" maxlength="10">
+            <!-- you can add the same attributes to the password as we did with the username -->
+             <br>
+
+             <label for="email">Email</label>
+             <input type="email" id="email" placeholder="john@doe.com">
+
+             <br>
+
+             <!-- phone number --- good information here: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/tel -->
+              <!-- pattern attribute -->
+              <label for="phone">Phone Number:</label>
+              <input type="tel" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+
+            <br>
+                <!-- birthday, date type for the input gets a calander  -->
+                <label for="bday">Birthday</label>
+                <input type="date" id="bday">
+                
+                <br>
+
+                <!-- quantity gives you a up/down scroll for numbers, giving min allows you to not have negatives, max so you can control how much is sold at once, value attribute allows you to set default value -->
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="0" max="99" value="1">
+            <br>
+
+                <!-- radio buttons, you can only select 1 from the group, name attribute allows you to group the radio buttons into one; so you can only pick one at a time to submit. -->
+            <label for="title">Title</label>
+            <label for="mr">Mr.</label>
+            <input type="radio" id="mr" value="mr" name="title">
+
+            <label for="ms">Ms.</label>
+            <input type="radio" id="ms" value="ms" name="title">
+
+            <label for="mrs">Mrs.</label>
+            <input type="radio" id="mrs" value="mrs" name="title">
+
+            <label for="phd">phd.</label>
+            <input type="radio" id="phd" value="phd" name="title">
+
+            <br>
+            <!-- dropdown menu has select tags not input tags; and then within the select tags we need option tags -->
+            <label for="payment">payment method</label>
+            <select id="payment">
+                <option value="wire">Wire</option>
+                <option value="ach">ACH</option>
+                <option value="cc">CredutCard</option>
+            </select>
+            <br>
+
+                <!-- checkbox; this is a single checkbox, I should figure out how to make multiple checkboxs with options. -->
+            <label for="subscribe">Subscribe</label>
+            <input type="checkbox" id="subscribe">
+                
+            <br>
+            <!-- the hight and width can be changed by adding rows and column tags  -->
+            <label for="feedback">feedback</label>
+            <textarea  id="feedback" rows="10" cols="50"></textarea>
+            <br>
+
+            <!-- file upload, you can limit the type of files that you can upload -->
+                <label for="file">file</label>
+                <input type="file" id="file" accept="image/png, image/jpeg">
+
+
+            <br>
+            <br>
+
+            <!-- to create an submit button, you just create a input tag with a type of submit, we need a back-end language to submit the data to. -->
+            <input type="submit">
+            <br>
+
+            <!-- reset button; will clear all the data typed in. -->
+             <input type="reset">
+
+    </form>
+
+
     
 </body>
 </html>
