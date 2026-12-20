@@ -1,6 +1,5 @@
-#Learning to Code
+# Learning to Code
 ## HTML, CSS & JavaScript
-
 <table width="100%">
     <tr>
         <td valign="top" width="50%">
@@ -155,4 +154,4 @@
     </tbody>
 </table>
 
-##Python and Django Full Stack Course
+## Python and Django Full Stack Course
