@@ -1,0 +1,16 @@
+#external{
+    background-color: black;
+    color: white;
+}
+
+body{
+    background-color: grey;
+}
+
+/* id is # 
+    id is used on a unique element.
+*/
+
+/* class is .
+    class is used on multiple elements.
+*/

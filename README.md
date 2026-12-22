@@ -23,88 +23,61 @@ This repo is my place to learn, practice, and keep track of everything I'm learn
                 <tbody>
                     <tr>
                         <td>1</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_1.html">Introduction to HTML</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_1.html">Introduction to HTML</a></td>
                     </tr>
                     <tr>
                         <td>2</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_2.html">Hyperlinks</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_2.html">Hyperlinks</a></td>
                     </tr>
                     <tr>
                         <td>3</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_3.html">Images</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_3.html">Images</a></td>
                     </tr>
                     <tr>
                         <td>4</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_4.html">Audio Files</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_4.html">Audio Files</a></td>
                     </tr>
                     <tr>
                         <td>5</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_5.html">Video Files</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_5.html">Video Files</a></td>
                     </tr>
                     <tr>
                         <td>6</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_6.html">Favicon</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_6.html">Favicon</a></td>
                     </tr>
                     <tr>
                         <td>7</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_7.html">Text Formatting</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_7.html">Text Formatting</a></td>
                     </tr>
                     <tr>
                         <td>8</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_8.html">Span &amp; Div</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_8.html">Span &amp; Div</a></td>
                     </tr>
                     <tr>
                         <td>9</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_9.html">Lists</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_9.html">Lists</a></td>
                     </tr>
                     <tr>
                         <td>10</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_10.html">Tables</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_10.html">Tables</a></td>
                     </tr>
                     <tr>
                         <td>11</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_11.html">Buttons</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_11.html">Buttons</a></td>
                     </tr>
                     <tr>
                         <td>12</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_12.html">Forms</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_12.html">Forms</a></td>
                     </tr>
                     <tr>
                         <td>13</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_13.html">Header &amp; Footer</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_13.html">Header &amp; Footer</a></td>
                     </tr>
                     <tr>
                         <td>14</td>
-                        <td>
-                            <a href="html-css-javascript/lecture_14.html">Introduction to CSS - HTML File</a><br>
-                            <a href="html-css-javascript/lecture_14.css">Introduction to CSS - CSS File</a>
-                        </td>
+                        <td><a href="html-css-javascript/lecture_14.html">Introduction to CSS - HTML File</a>
+                        <br>
+                        <a href="html-css-javascript/lecture_14.css">Introduction to CSS - CSS File</a></td>
                     </tr>
                 </tbody>
             </table>
@@ -150,13 +123,26 @@ This repo is my place to learn, practice, and keep track of everything I'm learn
         <tr>
             <td>Project # 1</td>
             <td>HTML</td>
-            <td>
-                <a href="html-css-javascript/Projects/project_1_lyrics.html">Lyrics</a>
-            </td>
+            <td><a href="html-css-javascript/Projects/project_1_lyrics.html">Lyrics</a></td>
         </tr>
         <tr>
             <td>Project # 2</td>
             <td>HTML</td>
+            <td><a href="html-css-javascript/Projects/project2_one_page_website">Portfolio</a></td>
+        </tr>
+        <tr>
+            <td>Project # 3</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Project # 4</td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>Project # 5</td>
+            <td></td>
             <td></td>
         </tr>
     </tbody>

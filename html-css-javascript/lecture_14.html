@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to CSS</title>
+    <!-- this is a stylesheet for external -->
+     <link rel="stylesheet" href="lecture_14.css">
+    <!-- Stylesheet goes at the top of the page when its internal. -->
+     <style>
+            #internal{
+                background-color: red;
+                color: gold;
+            }
+     </style>
+</head>
+<body>
+    <!-- css means casading stylesheet, apply css properties to color style or decorate our website-->
+    <!-- Three ways to style inline, internal and external -->
+        <!-- inline is css within the html code -->
+            <h1 style="color: blue;">Welcome to my website</h1>
+            <p style="background-color: yellow; color:red;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta ex praesentium quo neque accusantium quod ducimus perferendis iste harum tenetur quidem, libero sed molestiae molestias facilis? Esse quae sit aliquam.</p>
+
+        <!-- internal, means an internal on page -->
+            <p id="internal">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta ex praesentium quo neque accusantium quod ducimus perferendis iste harum tenetur quidem, libero sed molestiae molestias facilis? Esse quae sit aliquam.</p>
+
+        <!-- external, means a separate page -->
+            <p id="external">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta ex praesentium quo neque accusantium quod ducimus perferendis iste harum tenetur quidem, libero sed molestiae molestias facilis? Esse quae sit aliquam.</p>
+    
+</body>
+</html>
