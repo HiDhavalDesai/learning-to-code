@@ -128,7 +128,7 @@ This repo is my place to learn, practice, and keep track of everything I'm learn
         <tr>
             <td>Project # 2</td>
             <td>HTML</td>
-            <td><a href="html-css-javascript/Projects/project2_one_page_website.html">Portfolio</a></td>
+            <td><a href="html-css-javascript/Projects/project_2_one_page_website.html">Portfolio</a></td>
         </tr>
         <tr>
             <td>Project # 3</td>
