@@ -1,0 +1,32 @@
+body{
+    background-color: grey;
+}
+/* for colors we can use names, rgb values, heximal values or hsl values*/
+/* rgb values range from 0 to 255 for all three (0,0,0) to (255,255,255) */
+
+#title{
+    color: red
+}
+
+#one{
+ background-color: yellow;
+ color: red;
+}
+
+#two{
+    background-color: green;
+    color: white;
+}
+
+#three{
+    font-size: 20px;
+    color: green;
+    background-color: #ffff00;
+}
+
+#four{
+    background-color: red;
+    font-size: 30px;
+    color:aqua
+    font-family: 'Courier New', Courier, monospace;
+}

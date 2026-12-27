@@ -79,6 +79,12 @@ This repo is my place to learn, practice, and keep track of everything I'm learn
                         <br>
                         <a href="html-css-javascript/lecture_14.css">Introduction to CSS - CSS File</a></td>
                     </tr>
+                    <tr>
+                        <td>15</td>
+                        <td><a href="html-css-javascript/lecture_15.html">CSS Colors</a>
+                        <br>
+                        <a href="html-css-javascript/lecture_15.css">CSS Colors</a></td>
+                    </tr>
                 </tbody>
             </table>
         </td>
