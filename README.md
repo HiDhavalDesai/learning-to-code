@@ -81,15 +81,15 @@ This repo is my place to learn, practice, and keep track of everything I'm learn
                     </tr>
                     <tr>
                         <td>15</td>
-                        <td><a href="html-css-javascript/lecture_15.html">CSS Colors</a>
+                        <td><a href="html-css-javascript/lecture_15.html">CSS Colors - HTML File</a>
                         <br>
-                        <a href="html-css-javascript/lecture_15.css">CSS Colors</a></td>
+                        <a href="html-css-javascript/lecture_15.css">CSS Colors - CSS File</a></td>
                     </tr>
                     <tr>
                         <td>16</td>
-                        <td><a href="html-css-javascript/lecture_16.html">Fonts</a>
+                        <td><a href="html-css-javascript/lecture_16.html">Fonts - HTML File</a>
                         <br>
-                        <a href="html-css-javascript/lecture_16.css">Fonts</a></td>
+                        <a href="html-css-javascript/lecture_16.css">Fonts - CSS File</a></td>
                     </tr>
                 </tbody>
             </table>
