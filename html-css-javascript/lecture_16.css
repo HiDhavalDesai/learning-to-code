@@ -1,0 +1,42 @@
+h1 {
+    font-family: helvetica, arial, sans-serif;
+    font-size: 3em;
+}
+/* when we have one font after another it's a fall back. Just like lecture 5 with the video sourcing. */
+
+
+/* basic web based fonts -
+arial, verdana, helvetica, georgia, times new roman, courier new, lucida console, impact, comic sans ms*/
+
+#one{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+}
+
+/* For font, we can also do 1em, 1em = 100% anything greater than 1em increase the percentage amount as well. */
+
+#two{
+    font-weight: bold;
+    font-style: italic;
+}
+
+h3{
+    color: red;
+  font-family: "Playwrite NZ Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* To use google fonts, just copy the link to the style sheet and then add that font family where you want that style to display */
+
+/* we can also download the fonts from google and host them locally. Download and move the TTF files to the folder, then link to that stylesheet; then we need to create a font face rules
+
+@font-face{
+    src : url();
+        relative file path to the font file
+    font-family: "Playwrite NZ Guides";   // we can change the name of the font.
+        }
+we can do this for every font we want to use and host locally.
+
+*/
